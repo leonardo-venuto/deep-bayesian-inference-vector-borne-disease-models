@@ -1,0 +1,7 @@
+Model name: vSIR_CNmIm_sub_m_no_un_tr_f
+Config: {'T': 90, 'N': 1000000.0, 'ts_vars': ['C', 'N_m', 'I_m'], 'rescale': {'C': 100000.0, 'I_m': 100000.0}, 'noise': True, 'normalize_params': True, 'log1p': True, 'reduce_to_weekly': False, 'var_params': ['beta_m', 'a', 'mu_m', 'alpha_m']}
+Network type: tr
+Coupling layers: 6
+Summary net settings: {'n_fc': 2, 'sum_dim': 20, 'n_attention_blocks': 8}
+Attention settings: {'key_dim': 32, 'num_heads': 4, 'dropout': 0.01}
+Dense settings: {'units': 64, 'activation': 'relu', 'kernel_initializer': 'glorot_uniform'}
