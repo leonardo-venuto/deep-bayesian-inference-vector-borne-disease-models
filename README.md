@@ -1,6 +1,6 @@
 # Deep Bayesian Inference for Vector-Borne Disease Models
 
-This repository contains the code base for my Master's thesis *"[Deep Bayesian Inference for Vector-Borne Disease Models](Thesis.pdf)"*. The project investigates the use of amortized Bayesian inference to estimate parameters in vector-borne disease models (SEIR-SEI) and aims to explore the limits of parameter recovery and uncertainty quantification with synthetic epidemic data.
+This repository contains the code base for my Master's thesis *"[Deep Bayesian Inference for Vector-Borne Disease Models](thesis.pdf)"*. The project investigates the use of amortized Bayesian inference to estimate parameters in vector-borne disease models (SEIR-SEI) and aims to explore the limits of parameter recovery and uncertainty quantification with synthetic epidemic data.
 
 ---
 
